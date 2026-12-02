@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
+  "versionCode": 7,
+  "versionName": "1.6",
   "apkUrl": "https://github.com/abdoalseafy200911a-code/noor-app/releases/latest/download/NoorAlMuslim.apk",
-  "sha256": "fbf4b0589d7308386bf8cef4fe4b574ba78189468e1887be170e152bc601a3d2",
-  "notesAr": "الإصدار الأول المنشور: القرآن الكريم، الأذكار، الأدعية، السبحة، والأذان مع تنبيهات دقيقة. تحديث التطبيق من داخله.",
-  "notesEn": "First public release: Quran, adhkar, duas, tasbih and adhan with precise alerts. In-app updates enabled."
+  "sha256": "c08b29a4e21a7cfceea8f8a94015fe9dd2ca4c520a6065bfced8cc6c02161fe7",
+  "notesAr": "الإصدار ١.٦: شاشة أذان بخلفية إسلامية متحركة (سماء وهلال وأفق مسجد من تصميم التطبيق نفسه)، وتذكير لطيف كل ساعة بالذكر والصلاة على النبي مع إمكانية إيقافه وهدوء ليلي، واسم جديد: الأذان - Adhan.",
+  "notesEn": "Version 1.6: a full-screen adhan view with an animated Islamic background (sky, crescent and mosque skyline drawn by the app itself), gentle hourly dhikr and salawat reminders with an off switch and night quiet hours, and the new name: Adhan."
 }
