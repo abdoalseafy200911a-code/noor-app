@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "2.0",
   "apkUrl": "https://github.com/abdoalseafy200911a-code/noor-app/releases/latest/download/NoorAlMuslim.apk",
-  "sha256": "2a51c27dbfd95a7456bd67847ccc9f88d2a705e16ade10c5d55cb1f5be177379",
-  "notesAr": "الإصدار ١.٩: دعاء خاص بكل سورة عند فتحها (من القرآن أو الصحيح من السنة مع المصدر)، وتنظيف صفحة المناسبات من كل ما فيه خلاف أو غير مؤكد التاريخ.",
-  "notesEn": "Version 1.9: a dua for each surah when you open it (from the Quran or authentic hadith, with its source), and a cleaned occasions page without anything disputed or of uncertain date."
+  "sha256": "ed6488f25706cba4b093fd478ea9ae3032bdb667e61d10368f5142a161244f8e",
+  "notesAr": "الإصدار ٢.٠: الرجوع يعيدك لنفس الشاشة ونفس مكان التمرير، وانتقالات سلسة بين الصفحات، وحركة لمس لطيفة على كل الأزرار.",
+  "notesEn": "Version 2.0: going back returns you to the same screen and scroll position, smooth page transitions, and a gentle press animation on all buttons."
 }
