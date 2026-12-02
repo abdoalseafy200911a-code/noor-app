@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "2.7",
+  "versionCode": 19,
+  "versionName": "2.8",
   "apkUrl": "https://github.com/abdoalseafy200911a-code/noor-app/releases/latest/download/NoorAlMuslim.apk",
-  "sha256": "0624356c0e163f179fe1229f4d76fa7caa3698bb0209b293ed39c248a5b6e9df",
-  "notesAr": "الإصدار ٢.٧: إصلاح خطأ «تعذّر إضافة الودجت» الذي ظهر في ٢.٦.",
-  "notesEn": "Version 2.7: fixes the \"Couldn't add widget\" error that appeared in 2.6."
+  "sha256": "81f391bb472318c080d8714f19aece09693255a6c08afbbb750ede8d5109b67b",
+  "notesAr": "الإصدار ٢.٨: أربعة أشكال للودجت تظهر في قائمة الودجت: مصغّر (٢×١)، مربع (٢×٢)، شريط (٤×١)، وكبير (٤×٢) بالتاريخ الهجري والميلادي والصلاة التالية، بألوان كحلي وزمردي مع لمسات ذهبية.",
+  "notesEn": "Version 2.8: four widget shapes in the widget picker: compact (2x1), square (2x2), strip (4x1) and large (4x2) with Hijri and Gregorian date and the following prayer, in navy and emerald with gold accents."
 }
