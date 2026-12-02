@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4",
+  "versionCode": 16,
+  "versionName": "2.5",
   "apkUrl": "https://github.com/abdoalseafy200911a-code/noor-app/releases/latest/download/NoorAlMuslim.apk",
-  "sha256": "a661344e311fe21d28f69a8689b68f90e965736152b7524ae14e50577ade6643",
-  "notesAr": "الإصدار ٢.٤: ودجت مصغّر جديد للصلاة القادمة (حجم صغير)، ويمكن تصغير الودجت الحالي أيضاً.",
-  "notesEn": "Version 2.4: a new compact next-prayer widget (small size), and the existing widget can now be resized smaller too."
+  "sha256": "eae7409b907026a09ec7fbd9dc3837f2cbb899ce8ea0a48bcca4255d68f56ae3",
+  "notesAr": "الإصدار ٢.٥: تقوية تشغيل الأذان (إن لم يعمل المشغّل بعد ٣ ثوانٍ يُستخدم صوت الإشعار)، وسجل تفصيلي لآخر تنبيهات الأذان في شاشة فحص الأذان، وتذكيرات الذكر لا تمسح سجل الأذان.",
+  "notesEn": "Version 2.5: a stronger adhan playback (if the player is not really playing after 3 seconds, the notification sound is used), a detailed log of recent adhan events in the adhan check screen, and dhikr reminders no longer overwrite the adhan log."
 }
