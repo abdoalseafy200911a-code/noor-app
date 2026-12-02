@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
+  "versionCode": 9,
+  "versionName": "1.8",
   "apkUrl": "https://github.com/abdoalseafy200911a-code/noor-app/releases/latest/download/NoorAlMuslim.apk",
-  "sha256": "ca5f4e983da79dc9bc83a585f769c94f016b117e3819778530ee025cdd3d2ca3",
-  "notesAr": "الإصدار ١.٧: نافذة \"تحديث متاح\" تظهر عند فتح التطبيق مع زرّي تحديث ولاحقاً، وإصلاح فحص التحديث ليجلب أحدث إصدار فوراً بدل نسخة قديمة من الذاكرة المؤقتة.",
-  "notesEn": "Version 1.7: an \"Update available\" dialog when the app opens, with Update and Later buttons, and a fixed update check that fetches the newest release immediately instead of a cached copy."
+  "sha256": "b4b8171e82840ba8d8c63d36bc2a57615a056c445dd81b67da15b7b603f4671b",
+  "notesAr": "الإصدار ١.٨: بوصلة القبلة الحقيقية، وردي اليومي من القرآن مع المتابعة، متابعة الصلوات والصيام بإحصائية أسبوعية، ودجت الصلاة القادمة للشاشة الرئيسية، ووضع الصامت وقت الصلاة.",
+  "notesEn": "Version 1.8: a live Qibla compass, a daily Quran wird with progress, a prayer and fasting tracker with weekly stats, a next-prayer home-screen widget, and silent mode during prayer."
 }
