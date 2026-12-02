@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "2.5",
+  "versionCode": 17,
+  "versionName": "2.6",
   "apkUrl": "https://github.com/abdoalseafy200911a-code/noor-app/releases/latest/download/NoorAlMuslim.apk",
-  "sha256": "eae7409b907026a09ec7fbd9dc3837f2cbb899ce8ea0a48bcca4255d68f56ae3",
-  "notesAr": "الإصدار ٢.٥: تقوية تشغيل الأذان (إن لم يعمل المشغّل بعد ٣ ثوانٍ يُستخدم صوت الإشعار)، وسجل تفصيلي لآخر تنبيهات الأذان في شاشة فحص الأذان، وتذكيرات الذكر لا تمسح سجل الأذان.",
-  "notesEn": "Version 2.5: a stronger adhan playback (if the player is not really playing after 3 seconds, the notification sound is used), a detailed log of recent adhan events in the adhan check screen, and dhikr reminders no longer overwrite the adhan log."
+  "sha256": "cdc22da452e841a4ee8ddc59c49381fb0b7fd767b7c83fbcc4b2b9f042f144ba",
+  "notesAr": "الإصدار ٢.٦: الودجت الكبير صار حجمه الافتراضي ٢×٣ ويعرض التاريخ الهجري والميلادي والصلوات التالية، والودجت الصغير أصغر بخط أكبر، وخطوط وتنسيق الودجت أوضح.",
+  "notesEn": "Version 2.6: the large widget now defaults to 2x3 and shows the Hijri and Gregorian date and the following prayers; the compact widget is smaller with a bigger font; cleaner widget layouts."
 }
