@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1",
+  "versionCode": 13,
+  "versionName": "2.2",
   "apkUrl": "https://github.com/abdoalseafy200911a-code/noor-app/releases/latest/download/NoorAlMuslim.apk",
-  "sha256": "314771d2dc8b5add7974a1c4f3a39d7a5550f10398176bae08af4d093e14f707",
-  "notesAr": "الإصدار ٢.١: إزالة بطاقة طلب الدعاء من التطبيق، وبدلاً منها تنبيه لطيف بالدعاء للمطوّر في أوقات عشوائية نهاراً (حوالي ٣ مرات أسبوعياً) ويمكن إيقافه من الإعدادات.",
-  "notesEn": "Version 2.1: the in-app dua request card is gone. Instead, a gentle notification asks for a dua for the developer at random daytime hours (about 3 times a week), and you can turn it off in Settings."
+  "sha256": "5afa66e15a82296c1b2a8704e862e656d57c8a848c068a6310609d2d475a780b",
+  "notesAr": "الإصدار ٢.٢: تذكير الذكر والصلاة على النبي بصوت مقروء (صوت اصطناعي مولَّد)، وتختار الفترة: ١٥ أو ٣٠ أو ٦٠ دقيقة، ويمكن إيقاف الصوت من الإعدادات. لا يعمل الصوت في وضع الصامت.",
+  "notesEn": "Version 2.2: dhikr and salawat reminders now play a spoken voice (synthetic, generated), you choose the interval (15, 30 or 60 minutes), and the sound can be turned off in Settings. No sound in silent mode."
 }
