@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
+  "versionCode": 12,
+  "versionName": "2.1",
   "apkUrl": "https://github.com/abdoalseafy200911a-code/noor-app/releases/latest/download/NoorAlMuslim.apk",
-  "sha256": "ed6488f25706cba4b093fd478ea9ae3032bdb667e61d10368f5142a161244f8e",
-  "notesAr": "الإصدار ٢.٠: الرجوع يعيدك لنفس الشاشة ونفس مكان التمرير، وانتقالات سلسة بين الصفحات، وحركة لمس لطيفة على كل الأزرار.",
-  "notesEn": "Version 2.0: going back returns you to the same screen and scroll position, smooth page transitions, and a gentle press animation on all buttons."
+  "sha256": "314771d2dc8b5add7974a1c4f3a39d7a5550f10398176bae08af4d093e14f707",
+  "notesAr": "الإصدار ٢.١: إزالة بطاقة طلب الدعاء من التطبيق، وبدلاً منها تنبيه لطيف بالدعاء للمطوّر في أوقات عشوائية نهاراً (حوالي ٣ مرات أسبوعياً) ويمكن إيقافه من الإعدادات.",
+  "notesEn": "Version 2.1: the in-app dua request card is gone. Instead, a gentle notification asks for a dua for the developer at random daytime hours (about 3 times a week), and you can turn it off in Settings."
 }
