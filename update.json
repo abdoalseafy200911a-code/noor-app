@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "apkUrl": "https://github.com/abdoalseafy200911a-code/noor-app/releases/latest/download/NoorAlMuslim.apk",
-  "sha256": "b4b8171e82840ba8d8c63d36bc2a57615a056c445dd81b67da15b7b603f4671b",
-  "notesAr": "الإصدار ١.٨: بوصلة القبلة الحقيقية، وردي اليومي من القرآن مع المتابعة، متابعة الصلوات والصيام بإحصائية أسبوعية، ودجت الصلاة القادمة للشاشة الرئيسية، ووضع الصامت وقت الصلاة.",
-  "notesEn": "Version 1.8: a live Qibla compass, a daily Quran wird with progress, a prayer and fasting tracker with weekly stats, a next-prayer home-screen widget, and silent mode during prayer."
+  "sha256": "2a51c27dbfd95a7456bd67847ccc9f88d2a705e16ade10c5d55cb1f5be177379",
+  "notesAr": "الإصدار ١.٩: دعاء خاص بكل سورة عند فتحها (من القرآن أو الصحيح من السنة مع المصدر)، وتنظيف صفحة المناسبات من كل ما فيه خلاف أو غير مؤكد التاريخ.",
+  "notesEn": "Version 1.9: a dua for each surah when you open it (from the Quran or authentic hadith, with its source), and a cleaned occasions page without anything disputed or of uncertain date."
 }
