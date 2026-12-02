@@ -1,8 +1,8 @@
 {
-  "versionCode": 22,
-  "versionName": "3.1",
+  "versionCode": 23,
+  "versionName": "3.2",
   "apkUrl": "https://github.com/abdoalseafy200911a-code/noor-app/releases/latest/download/NoorAlMuslim.apk",
-  "sha256": "d034d7b46ed0118ed5ce5ceb0db01ffd24126d79d334a75e92a1a9e4095e622f",
-  "notesAr": "الإصدار ٣.١: تنبيه طلب الدعاء للمطوّر صار نصاً فقط بدون صوت مسجّل. باقي التنبيهات تبقى بالصوت.",
-  "notesEn": "Version 3.1: the developer dua-request notification is text only again, with no voice clip. All other notifications keep their voice."
+  "sha256": "596d9be5a9fed2a65f0f5011a694f872a5deda81f98caa56e3de5185fa29572d",
+  "notesAr": "تحديث ٣.٢: إشعار «في تحديث جديد» عند نزول إصدار جديد، وتنظيف الشاشة الرئيسية، وصفحة «حول التطبيق / المصادر» مطوية أسفل المزيد.",
+  "notesEn": "v3.2: a \"New update\" notification when a release is published, a cleaner Home screen, and a collapsed About / Sources row at the bottom of More."
 }
