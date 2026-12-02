@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3",
+  "versionCode": 15,
+  "versionName": "2.4",
   "apkUrl": "https://github.com/abdoalseafy200911a-code/noor-app/releases/latest/download/NoorAlMuslim.apk",
-  "sha256": "e975757e58f98881d2dd15ec23816d299d2f49e467291c1ca47d28ed9d32e4bf",
-  "notesAr": "الإصدار ٢.٣: الصوت أسرع (١.٢٥ مرة) في تذكيرات الذكر والصلاة على النبي. التذكير كل ١٥ دقيقة افتراضياً ويمكنك تغييره أو إيقاف الصوت من الإعدادات.",
-  "notesEn": "Version 2.3: the spoken voice in dhikr and salawat reminders is 1.25x faster. Reminders are every 15 minutes by default; you can change the interval or turn the sound off in Settings."
+  "sha256": "a661344e311fe21d28f69a8689b68f90e965736152b7524ae14e50577ade6643",
+  "notesAr": "الإصدار ٢.٤: ودجت مصغّر جديد للصلاة القادمة (حجم صغير)، ويمكن تصغير الودجت الحالي أيضاً.",
+  "notesEn": "Version 2.4: a new compact next-prayer widget (small size), and the existing widget can now be resized smaller too."
 }
