@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2",
+  "versionCode": 14,
+  "versionName": "2.3",
   "apkUrl": "https://github.com/abdoalseafy200911a-code/noor-app/releases/latest/download/NoorAlMuslim.apk",
-  "sha256": "5afa66e15a82296c1b2a8704e862e656d57c8a848c068a6310609d2d475a780b",
-  "notesAr": "الإصدار ٢.٢: تذكير الذكر والصلاة على النبي بصوت مقروء (صوت اصطناعي مولَّد)، وتختار الفترة: ١٥ أو ٣٠ أو ٦٠ دقيقة، ويمكن إيقاف الصوت من الإعدادات. لا يعمل الصوت في وضع الصامت.",
-  "notesEn": "Version 2.2: dhikr and salawat reminders now play a spoken voice (synthetic, generated), you choose the interval (15, 30 or 60 minutes), and the sound can be turned off in Settings. No sound in silent mode."
+  "sha256": "e975757e58f98881d2dd15ec23816d299d2f49e467291c1ca47d28ed9d32e4bf",
+  "notesAr": "الإصدار ٢.٣: الصوت أسرع (١.٢٥ مرة) في تذكيرات الذكر والصلاة على النبي. التذكير كل ١٥ دقيقة افتراضياً ويمكنك تغييره أو إيقاف الصوت من الإعدادات.",
+  "notesEn": "Version 2.3: the spoken voice in dhikr and salawat reminders is 1.25x faster. Reminders are every 15 minutes by default; you can change the interval or turn the sound off in Settings."
 }
