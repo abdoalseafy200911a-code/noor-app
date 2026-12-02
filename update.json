@@ -1,8 +1,8 @@
 {
-  "versionCode": 19,
-  "versionName": "2.8",
+  "versionCode": 21,
+  "versionName": "3.0",
   "apkUrl": "https://github.com/abdoalseafy200911a-code/noor-app/releases/latest/download/NoorAlMuslim.apk",
-  "sha256": "81f391bb472318c080d8714f19aece09693255a6c08afbbb750ede8d5109b67b",
-  "notesAr": "الإصدار ٢.٨: أربعة أشكال للودجت تظهر في قائمة الودجت: مصغّر (٢×١)، مربع (٢×٢)، شريط (٤×١)، وكبير (٤×٢) بالتاريخ الهجري والميلادي والصلاة التالية، بألوان كحلي وزمردي مع لمسات ذهبية.",
-  "notesEn": "Version 2.8: four widget shapes in the widget picker: compact (2x1), square (2x2), strip (4x1) and large (4x2) with Hijri and Gregorian date and the following prayer, in navy and emerald with gold accents."
+  "sha256": "e8bd95cf5392f2b11fe1e759039fd39b8d42b97b5387aa3c047ed94856f0e0e9",
+  "notesAr": "الإصدار ٣.٠: صوت لكل التنبيهات (الأذكار، طلب الدعاء، تذكيرات الصلاة، تجديد المواعيد)، وإصلاح تشغيل الصوت ليتبع مستوى صوت التنبيهات، وقوائم اختيار بتصميم التطبيق مع بحث للمدن، وأزرار لإضافة أشكال الودجت الأربعة من داخل التطبيق.",
+  "notesEn": "Version 3.0: a voice for every notification (dhikr, dua request, prayer reminders, renewal notice), clip playback now follows the notification volume, themed pickers with city search, and buttons to add all four widget shapes from inside the app."
 }
