@@ -1,8 +1,8 @@
 {
-  "versionCode": 21,
-  "versionName": "3.0",
+  "versionCode": 22,
+  "versionName": "3.1",
   "apkUrl": "https://github.com/abdoalseafy200911a-code/noor-app/releases/latest/download/NoorAlMuslim.apk",
-  "sha256": "e8bd95cf5392f2b11fe1e759039fd39b8d42b97b5387aa3c047ed94856f0e0e9",
-  "notesAr": "الإصدار ٣.٠: صوت لكل التنبيهات (الأذكار، طلب الدعاء، تذكيرات الصلاة، تجديد المواعيد)، وإصلاح تشغيل الصوت ليتبع مستوى صوت التنبيهات، وقوائم اختيار بتصميم التطبيق مع بحث للمدن، وأزرار لإضافة أشكال الودجت الأربعة من داخل التطبيق.",
-  "notesEn": "Version 3.0: a voice for every notification (dhikr, dua request, prayer reminders, renewal notice), clip playback now follows the notification volume, themed pickers with city search, and buttons to add all four widget shapes from inside the app."
+  "sha256": "d034d7b46ed0118ed5ce5ceb0db01ffd24126d79d334a75e92a1a9e4095e622f",
+  "notesAr": "الإصدار ٣.١: تنبيه طلب الدعاء للمطوّر صار نصاً فقط بدون صوت مسجّل. باقي التنبيهات تبقى بالصوت.",
+  "notesEn": "Version 3.1: the developer dua-request notification is text only again, with no voice clip. All other notifications keep their voice."
 }
