@@ -1,8 +1,8 @@
 {
-  "versionCode": 24,
-  "versionName": "3.3",
+  "versionCode": 25,
+  "versionName": "3.4",
   "apkUrl": "https://github.com/abdoalseafy200911a-code/noor-app/releases/latest/download/NoorAlMuslim.apk",
-  "sha256": "b117959882da96db9874908b87db5d5953e6653b0b965c69b22d7fcdc08c4f9e",
-  "notesAr": "تحديث ٣.٣: إشعار الذكر والدعاء بدون نغمة، والصوت يقف أول ما تشيل الإشعار، وإضافة حديث صحيح قصير من صحيح البخاري كل ٣٠ دقيقة (قابل للتعديل) بدون صوت.",
-  "notesEn": "v3.3: silent notification for voiced reminders and the voice stops when you swipe it away; new silent short authentic hadith (Sahih al-Bukhari) every 30 min, adjustable."
+  "sha256": "51188bfce042f81ee6f54857257970ab49ee469c7979de55fcaa2d22b6cb1cb9",
+  "notesAr": "تحديث ٣.٤: الحديث الشريف أصبح بصوت مسموع مثل أذكار الذكر والصلاة على النبي (٣٥ حديثاً من صحيح البخاري، بنصها ورقمها)، ويقف الصوت أول ما تشيل الإشعار، والإشعار نفسه بدون نغمة. وأصبح التطبيق يستقبل محتوى وإشعارات وإعدادات من لوحة التحكم بدون تحديث جديد، مع شريط تنبيه في الرئيسية.",
+  "notesEn": "v3.4: hadith notifications are now voiced like the dhikr clips (35 authentic Bukhari hadiths, exact text and number); the voice stops when you swipe the notification away and the notification stays silent. The app also receives content, announcements and settings from the admin panel without a new APK, with an optional banner on Home."
 }
