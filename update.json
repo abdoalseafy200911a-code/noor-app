@@ -1,8 +1,8 @@
 {
-  "versionCode": 25,
-  "versionName": "3.4",
+  "versionCode": 26,
+  "versionName": "3.5",
   "apkUrl": "https://github.com/abdoalseafy200911a-code/noor-app/releases/latest/download/NoorAlMuslim.apk",
-  "sha256": "51188bfce042f81ee6f54857257970ab49ee469c7979de55fcaa2d22b6cb1cb9",
-  "notesAr": "تحديث ٣.٤: الحديث الشريف أصبح بصوت مسموع مثل أذكار الذكر والصلاة على النبي (٣٥ حديثاً من صحيح البخاري، بنصها ورقمها)، ويقف الصوت أول ما تشيل الإشعار، والإشعار نفسه بدون نغمة. وأصبح التطبيق يستقبل محتوى وإشعارات وإعدادات من لوحة التحكم بدون تحديث جديد، مع شريط تنبيه في الرئيسية.",
-  "notesEn": "v3.4: hadith notifications are now voiced like the dhikr clips (35 authentic Bukhari hadiths, exact text and number); the voice stops when you swipe the notification away and the notification stays silent. The app also receives content, announcements and settings from the admin panel without a new APK, with an optional banner on Home."
+  "sha256": "d75719a3bf900003ad4a1337e8439ac01029f8f5bd13c54425bf3bea99c2c90b",
+  "notesAr": "تحديث ٣.٥: إشعارات لوحة التحكم بقت توصلك في ثواني حتى والتطبيق مقفول، من غير أي إعداد منك. هيظهر إشعار صغير ثابت إن الاتصال شغال، والتطبيق بيطلب منك مرة واحدة تسمح له يشتغل في الخلفية. لو الإشعار لسه بيتأخر، اسمح للتطبيق بالعمل في الخلفية من إعدادات البطارية.",
+  "notesEn": "v3.5: announcements from the admin panel now reach you in seconds even with the app closed, with no setup. A small ongoing notification shows the connection is on, and the app asks once for background permission. If an announcement is still late, allow the app to run in the background in your battery settings."
 }
