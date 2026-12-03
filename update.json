@@ -1,8 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "4.2",
-  "apkUrl": "https://github.com/abdoalseafy200911a-code/noor-app/releases/latest/download/NoorAlMuslim.apk",
-  "sha256": "6ea8cba16a1a75612f5e117b0050ac14e78f72015a9903aa6a56654f77cc8219",
-  "notesAr": "تحديث ٤.٢: الأذكار اللي بتيجي كل ربع ساعة بقت بصوت مشاري راشد وحمد الدريهم، تسجيلات حقيقية بدل الصوت الصناعي. واللي ملقينالهوش تسجيل حقيقي بقى نص من غير صوت.",
-  "notesEn": "v4.2: the recurring adhkar now play real recordings by Mishary Alafasy and Hamad al-Duraihim instead of the synthetic voice. Items with no real recording arrive as text only."
+  "versionCode": 35,
+  "versionName": "4.4",
+  "apkUrl": "https://raw.githubusercontent.com/abdoalseafy200911a-code/noor-app/main/apk/NoorAlMuslim-v4.4.apk",
+  "sha256": "6dbb291f14b39c51d616e6a9f69627f70df0d8e3c085dbe7b1c09fe62a83ffa7",
+  "notesAr": "تحديث جديد ياشباب"
 }
