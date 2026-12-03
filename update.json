@@ -1,8 +1,8 @@
 {
-  "versionCode": 32,
-  "versionName": "4.1",
+  "versionCode": 33,
+  "versionName": "4.2",
   "apkUrl": "https://github.com/abdoalseafy200911a-code/noor-app/releases/latest/download/NoorAlMuslim.apk",
-  "sha256": "6f6952757dc72fe1cd2463e3c91287498c7ca6fa84b1676e264c7f1b84399769",
-  "notesAr": "تحديث ٤.١: أسئلة اللعبة بقت من نص المصحف ومن الأحاديث اللي في التطبيق بس، وشلت التصنيفين المكتوبين.",
-  "notesEn": "v4.1: quiz questions are now only the ones derived from the Quran text and the app's own hadith list. The hand-written categories are gone."
+  "sha256": "6ea8cba16a1a75612f5e117b0050ac14e78f72015a9903aa6a56654f77cc8219",
+  "notesAr": "تحديث ٤.٢: الأذكار اللي بتيجي كل ربع ساعة بقت بصوت مشاري راشد وحمد الدريهم، تسجيلات حقيقية بدل الصوت الصناعي. واللي ملقينالهوش تسجيل حقيقي بقى نص من غير صوت.",
+  "notesEn": "v4.2: the recurring adhkar now play real recordings by Mishary Alafasy and Hamad al-Duraihim instead of the synthetic voice. Items with no real recording arrive as text only."
 }
