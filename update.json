@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "3.2",
+  "versionCode": 24,
+  "versionName": "3.3",
   "apkUrl": "https://github.com/abdoalseafy200911a-code/noor-app/releases/latest/download/NoorAlMuslim.apk",
-  "sha256": "596d9be5a9fed2a65f0f5011a694f872a5deda81f98caa56e3de5185fa29572d",
-  "notesAr": "تحديث ٣.٢: إشعار «في تحديث جديد» عند نزول إصدار جديد، وتنظيف الشاشة الرئيسية، وصفحة «حول التطبيق / المصادر» مطوية أسفل المزيد.",
-  "notesEn": "v3.2: a \"New update\" notification when a release is published, a cleaner Home screen, and a collapsed About / Sources row at the bottom of More."
+  "sha256": "b117959882da96db9874908b87db5d5953e6653b0b965c69b22d7fcdc08c4f9e",
+  "notesAr": "تحديث ٣.٣: إشعار الذكر والدعاء بدون نغمة، والصوت يقف أول ما تشيل الإشعار، وإضافة حديث صحيح قصير من صحيح البخاري كل ٣٠ دقيقة (قابل للتعديل) بدون صوت.",
+  "notesEn": "v3.3: silent notification for voiced reminders and the voice stops when you swipe it away; new silent short authentic hadith (Sahih al-Bukhari) every 30 min, adjustable."
 }
