@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "3.6",
+  "versionCode": 30,
+  "versionName": "3.9",
   "apkUrl": "https://github.com/abdoalseafy200911a-code/noor-app/releases/latest/download/NoorAlMuslim.apk",
-  "sha256": "60ebcb3b59b27724073ec05d4de427852084d321e0667310694c419d2c7907e3",
-  "notesAr": "تحديث ٣.٦: صوت الأحاديث بقى أهدى وأبطأ وأوضح، بقراءة متأنية ووقفات بين الجُمل، وده يخليه مفهوم أكتر لما تسمعه من سماعة الموبايل. كل الأحاديث الـ٣٥ اتسجلت من جديد. مفيش أي تغيير في الأذكار أو الصلوات على النبي، ولا في شكل التطبيق.",
-  "notesEn": "v3.6: the hadith voice is now slower, calmer and clearer, with a reflective pace and real pauses between phrases, so it is easier to follow on a phone speaker. All 35 hadith clips were re-recorded. Nothing changed in the dhikr or salawat clips, and nothing changed in the app itself."
+  "sha256": "fdeb2081b52d41a6d777ecefb34a9ec5fe9fc01b0e5d8a503cbb16f30a09e81c",
+  "notesAr": "تحديث ٣.٩: اختيار القارئ. الأذان بصوت العفاسي أو أحمد العمادي أو ماجد الحمذاني، والآية قبل الأذان بصوت ٦ قراء منهم عبدالباسط والحصري والمنشاوي والسديس والمعيقلي، والحديث بقى بصوت قارئ بشري بدل الصوت الصناعي. وجنب الحديث في صفحة القرآن علامة استمع تسمعه منها.",
+  "notesEn": "v3.9: voice picker. Choose the muezzin for the adhan (Alafasy, Ahmed al-Imadi, Majed al-Hamathani), the qari for the ayah before the adhan (six reciters including Abdul Basit, Husary, Minshawy, Sudais, Muaiqly), and the hadith voice (a human reciter instead of the synthetic one). A listen button now sits next to the hadith on the Quran page."
 }
